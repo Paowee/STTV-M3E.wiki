@@ -1,9 +1,11 @@
 Public streams can be browsed without signing in. Connect a Twitch account for followed channels, subscriber emotes and sending chat.
 
 ## Connect Twitch
-From the first grid column, press Left to open the sidebar and select **Add User** (or select the profile, then Add User). Leave the code on the TV and open the displayed Twitch activation address on a phone or computer. Enter only a code requested on your own TV.
-
-Sign in if prompted and check the username. Review the requested permissions and authorize if you agree: the app requests profile, follows, subscription status and chat access, including sending messages. Back on the TV, wait for the profile to replace Add User. If the code expires, reopen Add User for a new one.
+1. **On your TV**, press Left from the first column to open the sidebar. Select **Add User** at the top. If you see a profile instead, select it and choose **Add User**.
+2. Leave the code visible on the TV. **On your phone or computer**, open the Twitch activation address shown on the TV and enter the code. Only use a code you requested on your own TV.
+3. Sign in on Twitch if prompted. Check the username before continuing. If it's the wrong account, switch accounts first.
+4. Review the requested permissions and choose **Authorize** if you agree. The app requests access to your profile, follows, subscription status, and chat, including permission to send messages.
+5. **Back on the TV**, wait for the app to confirm access. Your profile should replace **Add User** in the sidebar. If the code expires, reopen **Add User** to get a new one.
 
 <details>
 <summary>See an example of the Twitch authorization screen</summary>
