@@ -5,4 +5,13 @@ From the first grid column, press Left to open the sidebar and select **Add User
 
 Sign in if prompted and check the username. Review the requested permissions and authorize if you agree: the app requests profile, follows, subscription status and chat access, including sending messages. Back on the TV, wait for the profile to replace Add User. If the code expires, reopen Add User for a new one.
 
-![Twitch authorization on TV](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/authorization.png)
+<details>
+<summary>See an example of the Twitch authorization screen</summary>
+
+This [original SmartTwitchTV example](https://fgl27.github.io/SmartTwitchTV/screenshot/loging.png) shows **SmartTV Android TV by fgl27**. The name, layout and permissions may differ on the current screen; review the actual request before authorizing.
+
+<p align="center"><img src="https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/authorization.png" width="400" alt="Twitch authorization example showing the account, requested permissions, and Authorize and Cancel buttons"></p>
+
+</details>
+
+For technical details, see [Twitch's device code flow](https://dev.twitch.tv/docs/authentication/getting-tokens-oauth/#device-code-grant-flow).
