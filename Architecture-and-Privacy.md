@@ -4,7 +4,7 @@ STTV-M3E is a fork of [SmartTwitchTV](https://github.com/fgl27/SmartTwitchTV), a
 
 Twitch remains central to the app: authentication and API/GraphQL requests support account and browsing features, HLS hosts deliver streams, IRC supports chat, and Twitch/CDN hosts deliver assets. Playback hostnames can be dynamic. Twitch-side watch/history behavior remains; this is not an offline or tracking-free client.
 
-Depending on features and settings, the app can also contact BTTV, FFZ and 7TV for emotes, recent-message services, ping-monitoring targets, launcher integration or configured playback proxies. Google Drive backup is user-enabled. See the [source-based endpoint inventory](https://github.com/Paowee/STTV-M3E/blob/main/docs/NETWORK_ENDPOINTS.md) for hosts, purposes and qualifications.
+Depending on features and settings, the app can also contact BTTV, FFZ and 7TV for emotes, recent-message services, ping-monitoring targets, or configured playback proxies. Google Drive backup is user-enabled. See the [source-based endpoint inventory](https://github.com/Paowee/STTV-M3E/blob/main/docs/NETWORK_ENDPOINTS.md) for hosts, purposes and qualifications.
 
 ## Privacy scope
 
