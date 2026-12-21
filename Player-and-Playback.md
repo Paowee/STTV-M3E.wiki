@@ -12,3 +12,13 @@ On supported devices, picture-in-picture and multistream let you keep watching w
 ![Player controls](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/player.png)
 
 Screenshot from the repository, captured on Android TV; the video area appears black in the capture.
+
+| Seek through the stream | Keep chat open |
+| --- | --- |
+| [![Focused seek bar with a one-second jump and target timestamp][seek]][seek] | [![Live Twitch chat beside the video][chat]][chat] |
+| Press **Up** from Pause, then **Left** or **Right** to preview a seek. | Press **2** or **Fast Forward** to put chat beside the video. |
+
+[seek]: https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/seek.png
+[chat]: https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/chat.png
+
+<sub>Captured on Android TV during a live stream by robcdee. The TV captures the controls and public chat, but the video appears black. Select a screenshot for full size.</sub>
