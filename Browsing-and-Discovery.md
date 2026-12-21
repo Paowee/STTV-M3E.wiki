@@ -8,10 +8,16 @@ In version 3.0.393, signed-in users can browse For You. Language badges appear i
 ## Navigate the grid
 From the first column press Left to open the sidebar; press Left again for Live Feed. Hold Left on a thumbnail for its options, or hold OK on a browsing grid to refresh. The bright focus ring shows where OK will act; the current sidebar page is marked separately.
 
-See the [README](https://github.com/Paowee/STTV-M3E#readme) for screenshots and the in-app Controls page for the full remote guide. Settings include sorting, refresh and content language preferences.
+See the in-app Controls page for the full remote guide. Settings include sorting, refresh and content language preferences.
 
-![Games grid](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/games.png)
+![Games on Android TV with a lavender focus ring and category art](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/games.png)
 
-![Sidebar navigation](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/nav.png)
+| Browse live streams | Move through the sidebar |
+| --- | --- |
+| [![Live grid with a loading indicator on the focused preview][live]][live] | [![Sidebar navigation][nav]][nav] |
+| The wavy indicator shows which preview is loading; the rest of the grid stays visible. | Dark purple marks the current page. Light lilac shows where OK will act. |
 
-Screenshots from the repository, captured with STTV Expressive 3.0.381. Interface details may change in later releases.
+[live]: https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/live.png
+[nav]: https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/nav.png
+
+<sub>Captured on Android TV with STTV Expressive 3.0.381. Select a screenshot to view it at full size; interface details may change in later releases.</sub>
