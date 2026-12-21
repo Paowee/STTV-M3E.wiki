@@ -19,6 +19,7 @@ Browse live channels, games, videos and clips from the couch. Watch streams and 
 - [Notifications](https://github.com/Paowee/STTV-M3E/wiki/Notifications) — configure live alerts.
 - [Troubleshooting](https://github.com/Paowee/STTV-M3E/wiki/Troubleshooting) — diagnose common issues.
 - [Architecture and Privacy](https://github.com/Paowee/STTV-M3E/wiki/Architecture-and-Privacy) — understand components and network services.
+- [Network Endpoint Inventory](https://github.com/Paowee/STTV-M3E/wiki/Network-Endpoint-Inventory) — review retained and removed network services.
 - [Startup Architecture Audit](https://github.com/Paowee/STTV-M3E/wiki/Startup-Architecture-Audit) — review the startup architecture audit.
 - [Build and Test](https://github.com/Paowee/STTV-M3E/wiki/Build-and-Test) — build and validate the project.
 - [Credits and License](https://github.com/Paowee/STTV-M3E/wiki/Credits-and-License) — project lineage and licensing.
