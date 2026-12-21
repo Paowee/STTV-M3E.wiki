@@ -1,6 +1,6 @@
-<img src="https://github.com/Paowee/STTV-M3E/raw/main/apk/app/src/main/res/mipmap-nodpi/ic_launcher.png" alt="STTV Expressive app icon" width="128">
+<p align="center"><img src="https://github.com/Paowee/STTV-M3E/raw/main/apk/app/src/main/res/drawable-xhdpi/banner.png" alt="STTV Expressive banner"></p>
 
-# Welcome to STTV Expressive (STTV-M3E)
+# Welcome to STTV Expressive Wiki
 
 STTV Expressive is an independent Twitch client for Android TV and Google TV, maintained by Paowee. It is a fork of SmartTwitchTV with a Material 3 Expressive interface built for a remote: dark surfaces, rounded cards, Google Sans Flex and a visible focus ring.
 
