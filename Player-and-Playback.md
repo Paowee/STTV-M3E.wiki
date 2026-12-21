@@ -6,6 +6,9 @@ Press OK while watching to show the timeline and controls. The highlighted butto
 ## Videos and diagnostics
 A VOD can be resumed or started over. The player can display quality, buffering, latency, network activity and other playback statistics. Settings include Restore Previous Playback, which resumes if Android closes the app while watching or after switching apps.
 
+## PiP and multistream
+On supported devices, picture-in-picture and multistream let you keep watching while using other views or watch more than one stream. Device hardware can limit concurrent playback. The [3.0.393 release notes](https://github.com/Paowee/STTV-M3E/releases/tag/v3.0.393) describe channel audio and volume controls and PiP/split-chat restoration improvements.
+
 ![Player controls](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/player.png)
 
 Screenshot from the repository, captured on Android TV; the video area appears black in the capture.
