@@ -7,3 +7,9 @@ The sidebar provides Search, Games, Live, Videos and Clips. Games organizes stre
 From the first column press Left to open the sidebar; press Left again for Live Feed. Hold Left on a thumbnail for its options, or hold OK on a browsing grid to refresh. The bright focus ring shows where OK will act; the current sidebar page is marked separately.
 
 See the [README](https://github.com/Paowee/STTV-M3E#readme) for screenshots and the in-app Controls page for the full remote guide. Settings include sorting, refresh and content language preferences.
+
+![Games grid](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/games.png)
+
+![Sidebar navigation](https://github.com/Paowee/STTV-M3E/raw/main/docs/screenshots/nav.png)
+
+Screenshots from the repository, captured with STTV Expressive 3.0.381. Interface details may change in later releases.
