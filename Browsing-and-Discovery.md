@@ -3,6 +3,8 @@ STTV Expressive lets you browse Twitch from a TV remote. Public streams are avai
 ## Find something to watch
 The sidebar provides Search, Games, Live, Videos and Clips. Games organizes streams by category; Live shows live channels, while Videos and Clips let you find recorded content. Select a thumbnail with OK to open it.
 
+In version 3.0.393, signed-in users can browse For You. Language badges appear in browsing, previews and playback, and the Following view shows a refresh time beside its count. See the [release notes](https://github.com/Paowee/STTV-M3E/releases/tag/v3.0.393) for version-specific changes.
+
 ## Navigate the grid
 From the first column press Left to open the sidebar; press Left again for Live Feed. Hold Left on a thumbnail for its options, or hold OK on a browsing grid to refresh. The bright focus ring shows where OK will act; the current sidebar page is marked separately.
 
